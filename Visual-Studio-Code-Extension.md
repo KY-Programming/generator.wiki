@@ -1,1 +1,1 @@
-Todo
+[See extension repository for details](https://github.com/KY-Programming/generator-vs-code/wiki)
