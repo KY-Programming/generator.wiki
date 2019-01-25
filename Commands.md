@@ -1,6 +1,6 @@
 Commands are executed like this
 ```
-KY.Generator.exe <command name> -<parameter name>=<parameter value>
+KY.Generator.exe <command-name> -<parameter-name>=<parameter-value>
 ```
 
 # Reflection
