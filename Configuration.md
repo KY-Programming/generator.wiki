@@ -19,6 +19,7 @@ RelativePath | string | no | Absolute or relative path to the output folder
 SkipNamespace | bool | no | Forces that no namespace is used for the output class<br>Especially usefull for TS 
 PropertiesToFields | bool | no | Converts all properties to public fields
 FieldsToProperties | bool | no | Converts all public fields to properties
+FormatNames | bool | no | Format class, properties or fields in lower camel case
 
 ## Example
 Reads an assembly and output them to models folder  
