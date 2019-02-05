@@ -16,4 +16,4 @@ relativePath | string | no | Absolute or relative path to the output folder | -r
 skipNamespace | bool | no | Forces that no namespace is used for the output class<br>Especially usefull for TS | -skipNamespace=true
 propertiesToFields | bool | no | Converts all properties to public fields | -propertiesToFields=true
 fieldsToProperties | bool | no | Converts all public fields to properties | -fieldsToProperties=true
-formatNames | bool | no | Format class, properties or fields in lower camel case
+formatNames | bool | no | Format class, properties or fields in lower camel case for TypeScript or in camel case for C#
