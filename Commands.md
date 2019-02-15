@@ -4,7 +4,7 @@ KY.Generator.exe <command-name> -<parameter-name>=<parameter-value>
 ```
 
 # Run
-Run configuration from an file
+Run configuration from an file  
 Command: _run_
 ## Parameters
 Name | Value | Required | Description | Example
