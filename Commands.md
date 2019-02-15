@@ -31,7 +31,7 @@ formatNames | bool | no | Format class, properties or fields in lower camel case
 
 
 # Watchdog
-Wait until an webserver started or an file or directory is created  
+Suspend generation until a website is available or a file or directory exists 
 Command: _watchdog_
 ## Parameters
 Name | Value | Required | Description | Example
