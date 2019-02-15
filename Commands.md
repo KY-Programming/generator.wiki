@@ -3,6 +3,16 @@ Commands are executed like this
 KY.Generator.exe <command-name> -<parameter-name>=<parameter-value>
 ```
 
+# Run
+Run configuration from an file
+Command: _run_
+## Parameters
+Name | Value | Required | Description | Example
+--- | --- | --- | --- | ---
+path | string | yes | Absolute or relative path to file that should be executed | -path=C:\test\generator.json
+output | string | yes | Absolute or relative path to the output folder | -output="C:\test\gen files" <br> -output=C:\test
+configuration | string | no | Alternative to path. Pass the configuration that should be run | -configuration="{...}"
+
 # Reflection
 Extract a type and output them to C# or TypeScript  
 Command: _reflection_
@@ -32,7 +42,7 @@ directory | string | (yes) | Wait until directory exists | -directory=C:\test
 command | string | yes | Command to execute after wait | -command=run
 timeout | timestamp | no | Wait at most 5 minutes. Cancel generation after timeout | -timeout=00:05:00
 delay | timestamp | no | Wait 1 second before first request is started | -delay=00:00:01
-sleep | timestamp | no | Sleep between each try | -sleep=00:00:0.1 or -sleep=100
+sleep | timestamp | no | Sleep between each try | -sleep=00:00:0.1<br>-sleep=100
 tries | number | no | Maximum tries before cancel generation (default: 0) | -tries=100
 async | boolean | no | Forces the generator to run in separate process (e.g. after build) | -async
 ## Example
