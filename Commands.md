@@ -4,6 +4,7 @@ KY.Generator.exe <command-name> -<parameter-name>=<parameter-value>
 ```
 
 # Reflection
+Extract a type and output them to C# or TypeScript  
 Command: _reflection_
 ## Parameters
 Name | Value | Required | Description | Example
@@ -17,3 +18,28 @@ skipNamespace | bool | no | Forces that no namespace is used for the output clas
 propertiesToFields | bool | no | Converts all properties to public fields | -propertiesToFields
 fieldsToProperties | bool | no | Converts all public fields to properties | -fieldsToProperties
 formatNames | bool | no | Format class, properties or fields in lower camel case for TypeScript or in camel case for C# | -formatNames
+
+
+# Watchdog
+Wait until an webserver started or an file or directory is created  
+Command: _watchdog_
+## Parameters
+Name | Value | Required | Description | Example
+--- | --- | --- | --- | ---
+url | string | (yes) | Wait until url return success http code (e.g. 200) | -url=http://ky-programming.de
+file | string | (yes) | Wait until file exists | -file=C:\test.txt
+directory | string | (yes) | Wait until directory exists | -directory=C:\test
+command | string | yes | Command to execute after wait | -command=run
+timeout | timestamp | no | Wait at most 5 minutes. Cancel generation after timeout | -timeout=00:05:00
+delay | timestamp | no | Wait 1 second before first request is started | -delay=00:00:01
+sleep | timestamp | no | Sleep between each try | -sleep=00:00:0.1 or -sleep=100
+tries | number | no | Maximum tries before cancel generation (default: 0) | -tries=100
+async | boolean | no | Forces the generator to run in separate process (e.g. after build) | -async
+## Example
+The following example will be executed in Visual Studio Post-Build event.  
+It will open a new generator process (so the build can complete and the website can be started), and wait until the website is up. Then the configuration from the file will be executed
+```
+KY.Generator.exe watchdog -async -url=http://localhost:8080 -delay=00:00:10 -command=run -run-path=C:\test\generator.json -run-output=C:\test\output
+```
+## Todo
+File and directory watchdog not yet available
