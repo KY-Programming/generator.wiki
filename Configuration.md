@@ -2,11 +2,11 @@
 todo
 
 # Reflection
-Extract an type an output them to C# or TypeScript
+Extract a type and output them to C# or TypeScript
 
 ## Prerequisites
 Requires an output Language e.g. TypeScript or CSharp  
-Requires at least one  Refection/Type combination
+Requires at least one Refection/Type combination
 
 ## Parameters
 Name | Value | Required | Description
@@ -37,3 +37,50 @@ Reads an assembly and output them to models folder
   }
 }
 ```
+[More examples are found here](https://github.com/KY-Programming/generator/tree/master/Examples/Reflection)
+
+# Json
+Create a class from a json file or request
+
+## Prerequisites
+Requires an output language e.g. TypeScript or CSharp  
+Requires at least one Json entry with at least one ToObject definition
+
+## Parameters
+### ToObject
+Name | Value | Required | Description
+--- | --- | --- | ---
+Source | string | yes | Absolute or relative path to json file
+Namespace | string | yes | Only C# requires a namespace
+Name | string | yes | Name of the new type (class name)
+RelativePath | string | no | Relative path to output directory
+FormatNames | bool | no | If set to true, all property, field and class names will be formatted by language style guide
+WithReader | bool | no | If set to true, an Read method will be added to read the json from disk
+
+### Reader
+Name | Value | Required | Description
+--- | --- | --- | ---
+Namespace | string | yes | Only C# requires a namespace (default: namespace from ToObject)
+Name | string | yes | Name of the new type (class name) (default: name from ToObject plus Reader)
+RelativePath | string | no | Relative path to output directory (default: path from ToObject)
+
+## Examples
+```json
+{
+  "Language":  "Csharp",
+  "Json": {
+    "ToObject": {
+      "Source":  "simple.json",
+      "Namespace":  "KY.Generator.Examples.Json.Reader",
+      "Name":  "SimpleWithReader",
+      "FormatNames":  true,
+      "WithReader":  true 
+    }
+  } 
+}
+```
+[More examples are found here](https://github.com/KY-Programming/generator/tree/master/Examples/Json)
+
+## Todo
+Json request not yet available
+
