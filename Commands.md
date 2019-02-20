@@ -51,9 +51,9 @@ It will open a new generator process (so the build can complete and the website 
 ```
 KY.Generator.exe watchdog -async -url=http://localhost:8080 -delay=00:00:10 -command=run -run-path=C:\test\generator.json -run-output=C:\test\output
 ```
-To use it for an ASP.net Core project, you can use the appsettings.json. To read from appsettings the Post-build event looks like (maybe you have to change the version 0.9.3 to your current version)
+To use it for an ASP.net Core project, you can use the launchSettings.json. To read from launchSettings the Post-build event looks like (maybe you have to change the version 0.9.3 to your current version)
 ```
-"%USERPROFILE%\.nuget\packages\ky.generator.cli.standalone\0.9.3\tools\KY.Generator.exe" watchdog -async -appsettings="$(ProjectDir)appsettings.json" -delay=00:00:10 -command=run -run-path="$(ProjectDir)generator.json" -run-output="$(ProjectDir)ClientApp"
+"%USERPROFILE%\.nuget\packages\ky.generator.cli.standalone\0.9.3\tools\KY.Generator.exe" watchdog -async -launchSettings="$(ProjectDir)launchSettings.json" -delay=00:00:10 -command=run -run-path="$(ProjectDir)generator.json" -run-output="$(ProjectDir)ClientApp"
 ```
 
 ## Todo
