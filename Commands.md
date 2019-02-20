@@ -36,7 +36,7 @@ Command: _watchdog_
 ## Parameters
 Name | Value | Required | Description | Example
 --- | --- | --- | --- | ---
-url | string | (yes) | Wait until url return success http code (e.g. 200) | -url=http://ky-programming.de
+url | string | (yes) | Wait until url return success http code (e.g. 200) | -url=http://localhost:8080
 file | string | (yes) | Wait until file exists | -file=C:\test.txt
 directory | string | (yes) | Wait until directory exists | -directory=C:\test
 command | string | yes | Command to execute after wait | -command=run
