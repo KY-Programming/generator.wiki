@@ -51,5 +51,10 @@ It will open a new generator process (so the build can complete and the website 
 ```
 KY.Generator.exe watchdog -async -url=http://localhost:8080 -delay=00:00:10 -command=run -run-path=C:\test\generator.json -run-output=C:\test\output
 ```
+To use it for an ASP.net Core project, you can use the appsettings.json. Then the url is read from appsettings.
+```
+KY.Generator.exe watchdog -async -appsettings="$(ProjectDir)appsettings.json" -delay=00:00:10 -command=run -run-path="$(ProjectDir)generator.json" -run-output="$(ProjectDir)ClientApp"
+```
+
 ## Todo
 File and directory watchdog not yet available
