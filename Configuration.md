@@ -20,6 +20,7 @@ SkipNamespace | bool | no | Forces that no namespace is used for the output clas
 PropertiesToFields | bool | no | Converts all properties to public fields
 FieldsToProperties | bool | no | Converts all public fields to properties
 FormatNames | bool | no | Format class, properties or fields in lower camel case for TypeScript or in camel case for C#
+FromAttributes | bool | no | **(>= v1.0)** Run trough all loaded assemblies and searches for types with Generate attribute. (If set to true, Assembly, Namespace and Name parameters are ignored)
 
 ## Example
 Reads an assembly and output them to models folder  
