@@ -38,9 +38,21 @@ The order of the tags is very important. Because the readers and writers are exe
 A reader tag always starts with the `read` tag, containing the name of the reader.
 The other properties are specified by the possibilities of the reader.
 
+```json
+{
+  "read": "reader-name",
+}
+```
+
 ## Add a Writer
 A writer tag always start with the `write` tag, containing the name of the writer.
 The other properties are specified by the possibilities of the writer.
+
+```json
+{
+  "write": "writer-name",
+}
+```
 
 ## Further details
 Each module contains multiple readers and writers, see the documentation of the modules for more details how to configure a reader or writer.
