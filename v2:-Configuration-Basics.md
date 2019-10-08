@@ -41,6 +41,7 @@ The other properties are specified by the possibilities of the reader.
 ```json
 {
   "read": "reader-name",
+  "reader-property": "with-value"
 }
 ```
 
@@ -51,6 +52,7 @@ The other properties are specified by the possibilities of the writer.
 ```json
 {
   "write": "writer-name",
+  "writer-property": "with-value"
 }
 ```
 
