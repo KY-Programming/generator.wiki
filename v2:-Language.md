@@ -32,3 +32,6 @@ The name of the language is `csharp`.
 
 ## TypeScript
 The name of the language is `typescript`.
+
+## Custom Language
+You can easily writer your own language or modify/extend existing languages. See the customizing  section
