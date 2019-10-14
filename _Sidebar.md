@@ -2,7 +2,7 @@
 [Overview](https://github.com/KY-Programming/generator/wiki/v2:-Overview)
 
 #### Setup
-[Visual Studio](https://github.com/KY-Programming/generator/wiki/v2:-Overview)
+[Visual Studio](https://github.com/KY-Programming/generator/wiki/v2:-Setup-for-Visual-Studio)
 
 [Console/Powershell](https://github.com/KY-Programming/generator/wiki/v2:-Setup-for-Console-Powershell)
 
