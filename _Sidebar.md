@@ -1,12 +1,12 @@
-### v2
+## v2
 [Overview](https://github.com/KY-Programming/generator/wiki/v2:-Overview)
 
-#### Setup
+### Setup
 [Visual Studio](https://github.com/KY-Programming/generator/wiki/v2:-Setup-for-Visual-Studio)
 
 [Console/Powershell](https://github.com/KY-Programming/generator/wiki/v2:-Setup-for-Console-Powershell)
 
-#### Configuration
+### Configuration
 [Basics](https://github.com/KY-Programming/generator/wiki/v2:-Configuration-Basics)
 
 [Add Reader](https://github.com/KY-Programming/generator/wiki/v2:-Configuration-Basics#add-a-reader)
@@ -15,17 +15,17 @@
 
 [Load a Module](https://github.com/KY-Programming/generator/wiki/v2:-Configuration-load-a-module)
 
-#### Languages
+### Languages
 [C#](https://github.com/KY-Programming/generator/wiki/v2:-Language#c)
 
 [TypeScript](https://github.com/KY-Programming/generator/wiki/v2:-Language#typescript)
 
-#### Modules
+### Modules
 Angular
 
 ASP.NET / ASP.NET Core
 
-##### Core
+#### Core
 Overview
 
 [Use a Cookie](https://github.com/KY-Programming/generator/wiki/v2:-Use-a-Cookie)
@@ -42,7 +42,7 @@ Watchdog
 
 Xml
 
-#### Customizing
+### Customizing
 Add a Language
 
 Add a Module
@@ -51,7 +51,7 @@ Add a Reader
 
 Add a Writer
 
-### v1
+## v1
 [Commands](https://github.com/KY-Programming/generator/wiki/v1:-Commands)
 
 [Configuration](https://github.com/KY-Programming/generator/wiki/v1:-Configuration)
