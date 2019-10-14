@@ -25,7 +25,10 @@ Angular
 
 ASP.NET / ASP.NET Core
 
-Core
+##### Core
+Overview
+
+[Use a Cookie](https://github.com/KY-Programming/generator/wiki/v2:-Use-a-Cookie)
 
 Json
 
