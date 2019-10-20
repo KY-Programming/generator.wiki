@@ -39,6 +39,7 @@ OpenApi / Swagger
 Reflection
 
 TSQL
+- [How-to](https://ky-programming.de/KnowledgeBase/generator-tsql)
 
 Watchdog
 
