@@ -39,9 +39,9 @@ OpenApi / Swagger
 Reflection
 
 TSQL
-- [How-to ASP.Net](https://ky-programming.de/KnowledgeBase/generator-tsql)
+- [How-to for ASP.Net](https://ky-programming.de/KnowledgeBase/generator-tsql)
 
-- [How-to ASP.NET Core](https://ky-programming.de/KnowledgeBase/generator-tsql-core)
+- [How-to for ASP.NET Core](https://ky-programming.de/KnowledgeBase/generator-tsql-core)
 
 Watchdog
 
