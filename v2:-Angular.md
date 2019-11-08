@@ -15,7 +15,7 @@ Requires at least one reader, like from a [ASP controller](https://github.com/KY
 }
 ```
 
-## Override Service Name
+### Override Service Name
 
 ```json
 ...
@@ -28,7 +28,7 @@ Requires at least one reader, like from a [ASP controller](https://github.com/KY
 }
 ```
 
-## Custom HttpClient
+### Custom HttpClient
 Use a custom http client instead the @angular/core/http HttpClient
 ```json
 ...
@@ -41,5 +41,30 @@ Use a custom http client instead the @angular/core/http HttpClient
       "import": "../../custom-http-client"
     }
   }
+}
+```
+
+## Example
+### Generate a angular class from a C# class
+```json
+{
+  "version": 2,
+  "generate": [
+    {
+      "read": "reflection",
+      "controller": {
+        "assembly": "..\\..\\..\\..\\Examples\\AspDotNet\\WebApi\\bin\\KY.Generator.Examples.AspDotNet.dll",
+        "namespace": "KY.Generator.Examples.AspDotNet.Models",
+        "name": "User"
+      }
+    },
+    {
+      "write": "angular",
+      "model": {
+        "relativePath": "src/app/models",
+        "propertiesToFields": true
+      }
+    }
+  ]
 }
 ```
