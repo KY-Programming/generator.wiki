@@ -1,23 +1,17 @@
 # Angular
 
-
 ## Write
 Requires at least one reader, like from a [ASP controller](https://github.com/KY-Programming/generator/wiki/v2:-ASP.NET---ASP.NET-Core#read) or [Reflection model](#TODO)
 ```json
 {
-  "version": 2,
-  "generate": [
-    {
-      "write": "angular",
-      "service": {
-        "relativePath": "src/app/services"
-      },
-      "model": {
-        "relativePath": "src/app/models",
-        "propertiesToFields": true
-      }
-    }
-  ]
+  "write": "angular",
+  "service": {
+    "relativePath": "src/app/services"
+  },
+  "model": {
+    "relativePath": "src/app/models",
+    "propertiesToFields": true
+  }
 }
 ```
 
