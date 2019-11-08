@@ -3,14 +3,9 @@
 ## Read
 ```json
 {
-  "version": 2,
-  "generate": [
-    {
-      "read": "reflection",
-      "assembly": "KY.Generator.Test.dll",
-      "namespace": "KY.Generator.Test",
-      "name":  "TestClass" 
-    }
-  ]
+  "read": "reflection",
+  "assembly": "KY.Generator.Test.dll",
+  "namespace": "KY.Generator.Test",
+  "name":  "TestClass" 
 }
 ```
