@@ -32,7 +32,7 @@ Core
 
 [Json](https://github.com/KY-Programming/generator/wiki/v2:-Json)
 
-[oData](https://github.com/KY-Programming/generator/wiki/v2:-oData)
+[oData](https://github.com/KY-Programming/generator/wiki/v2:-oData) (WIP)
 
 [OpenApi / Swagger](https://github.com/KY-Programming/generator/wiki/v2:-OpenApi---Swagger)
 
