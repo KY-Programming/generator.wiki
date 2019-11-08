@@ -2,7 +2,7 @@
 
 
 ## Write
-Requires at least one reader, like from a [ASP controller](#TODO) or [Reflection model](#TODO)
+Requires at least one reader, like from a [ASP controller](https://github.com/KY-Programming/generator/wiki/v2:-ASP.NET---ASP.NET-Core#read) or [Reflection model](#TODO)
 ```json
 {
   "version": 2,
