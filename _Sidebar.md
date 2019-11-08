@@ -21,31 +21,36 @@
 [TypeScript](https://github.com/KY-Programming/generator/wiki/v2:-Language#typescript)
 
 ## Modules
-Angular
+[Angular](https://github.com/KY-Programming/generator/wiki/v2:-Angular)
 
-ASP.NET / ASP.NET Core
+[ASP.NET / ASP.NET Core](https://github.com/KY-Programming/generator/wiki/v2:-ASP.NET---ASP.NET-Core)
 
 Core
 - Overview
 
 - [Use a Cookie](https://github.com/KY-Programming/generator/wiki/v2:-Use-a-Cookie)
 
-Json
+[Json](https://github.com/KY-Programming/generator/wiki/v2:-Json)
 
-oData
+[oData](https://github.com/KY-Programming/generator/wiki/v2:-oData)
 
-OpenApi / Swagger
+[OpenApi / Swagger](https://github.com/KY-Programming/generator/wiki/v2:-OpenApi---Swagger)
 
-Reflection
+[Reflection](https://github.com/KY-Programming/generator/wiki/v2:-Reflection)
 
-TSQL
+[TSQL](https://github.com/KY-Programming/generator/wiki/v2:-TSQL)
 - [How-to for ASP.Net](https://ky-programming.de/KnowledgeBase/generator-tsql)
 
 - [How-to for ASP.NET Core](https://ky-programming.de/KnowledgeBase/generator-tsql-core)
 
-Watchdog
+[Watchdog](https://github.com/KY-Programming/generator/wiki/v2:-Watchdog)
 
 Xml
+
+## Examples
+Generate Angular service from ASP.NET
+
+Generate ASP.NET controller from TSQL database
 
 ## Customizing
 Add a Language
