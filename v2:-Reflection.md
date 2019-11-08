@@ -9,3 +9,6 @@
   "name":  "TestClass" 
 }
 ```
+
+## Example
+See [angular example](https://github.com/KY-Programming/generator/wiki/v2:-Angular#example)
