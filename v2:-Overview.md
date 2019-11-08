@@ -27,3 +27,7 @@ For **.NET Core** use the [KY.Generator.CLI.Core.Standalone](https://www.nuget.o
 ## Modules
 
 TODO
+
+## Commands
+
+TODO
