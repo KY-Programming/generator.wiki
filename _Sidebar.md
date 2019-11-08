@@ -45,7 +45,7 @@ Core
 
 [Watchdog](https://github.com/KY-Programming/generator/wiki/v2:-Watchdog)
 
-Xml
+Xml (WIP)
 
 ## Examples
 Generate Angular service from ASP.NET
