@@ -1,4 +1,5 @@
 # Json
+Generate a class from a json file
 
 ## Read
 Reads the schema informations from a json object
