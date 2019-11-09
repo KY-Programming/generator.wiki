@@ -52,11 +52,9 @@ Use a custom http client instead the @angular/core/http HttpClient
   "generate": [
     {
       "read": "reflection",
-      "controller": {
-        "assembly": "..\\..\\..\\..\\Examples\\AspDotNet\\WebApi\\bin\\KY.Generator.Examples.AspDotNet.dll",
-        "namespace": "KY.Generator.Examples.AspDotNet.Models",
-        "name": "User"
-      }
+      "assembly": "..\\..\\..\\..\\Examples\\AspDotNet\\WebApi\\bin\\KY.Generator.Examples.AspDotNet.dll",
+      "namespace": "KY.Generator.Examples.AspDotNet.Models",
+      "name": "User"
     },
     {
       "write": "angular",
