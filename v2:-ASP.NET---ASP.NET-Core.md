@@ -30,12 +30,7 @@ The assembly path can be relative to the configuration file, the output director
     {
       "write": "angular",
       "service": {
-        "relativePath": "src/app/services",
-        "name": "CustomValuesService",
-        "httpClient": {
-          "name": "CustomHttpClient",
-          "import": "../../custom-http-client"
-        }
+        "relativePath": "src/app/services"
       },
       "model": {
         "relativePath": "src/app/models",
