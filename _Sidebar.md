@@ -47,6 +47,12 @@ Core
 
 Xml (WIP)
 
+## Commands
+
+Version
+
+Reflection
+
 ## Examples
 [Generate angular service from ASP.NET Web Api controller](https://github.com/KY-Programming/generator/tree/master/Examples/AspDotNet/WebApi)
 
