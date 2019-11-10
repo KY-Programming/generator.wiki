@@ -31,3 +31,9 @@ TODO
 ## Commands
 
 TODO
+
+## Examples
+[Generate angular service from ASP.NET Web Api controller](https://github.com/KY-Programming/generator/tree/master/Examples/AspDotNet/WebApi)
+
+[Generate angular service from ASP.NET Core Api controller](https://github.com/KY-Programming/generator/tree/master/Examples/AspDotNet/CoreApi)
+
