@@ -25,15 +25,10 @@ For **.NET Framework** use the [KY.Generator.CLI.Standalone](https://www.nuget.o
 For **.NET Core** use the [KY.Generator.CLI.Core.Standalone](https://www.nuget.org/packages/KY.Generator.CLI.Core.Standalone/) ![](https://img.shields.io/nuget/v/KY.Generator.CLI.Core.Standalone.svg?style=flat)
 
 ## Modules
-
-TODO
+See modules section on right side
 
 ## Commands
-
-TODO
+See commands section on right side
 
 ## Examples
-[Generate angular service from ASP.NET Web Api controller](https://github.com/KY-Programming/generator/tree/master/Examples/AspDotNet/WebApi)
-
-[Generate angular service from ASP.NET Core Api controller](https://github.com/KY-Programming/generator/tree/master/Examples/AspDotNet/CoreApi)
-
+See examples section on right side
