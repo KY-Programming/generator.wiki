@@ -11,4 +11,8 @@
 ```
 
 ## Example
-See [angular example](https://github.com/KY-Programming/generator/wiki/v2:-Angular#example)
+[Generate TypeScript class from C# class (.net Core)](https://github.com/KY-Programming/generator/tree/master/Examples/Reflection/ReflectionFromCore)
+
+[Generate TypeScript class from C# class (.net Standard)](https://github.com/KY-Programming/generator/tree/master/Examples/Reflection/ReflectionFromStandard)
+
+[Generate TypeScript class from C# class (.net Framework executable)](https://github.com/KY-Programming/generator/tree/master/Examples/Reflection/ReflectionFromExecutable)
