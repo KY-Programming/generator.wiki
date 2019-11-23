@@ -16,3 +16,5 @@
 [Generate TypeScript class from C# class (.net Standard)](https://github.com/KY-Programming/generator/tree/master/Examples/Reflection/ReflectionFromStandard)
 
 [Generate TypeScript class from C# class (.net Framework executable)](https://github.com/KY-Programming/generator/tree/master/Examples/Reflection/ReflectionFromExecutable)
+
+[Generate TypeScript class from C# class (via attributes)](https://github.com/KY-Programming/generator/tree/master/Examples/Reflection/ReflectionFromAttributes)
