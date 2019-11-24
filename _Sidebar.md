@@ -61,13 +61,13 @@ Reflection
 Generate ASP.NET controller from TSQL database
 
 ## Customizing
-Add a Language
+Create a Language
 
-Add a Module
+[Create a Module](https://github.com/KY-Programming/generator/wiki/v2:-Customizing#create-a-module)
 
-Add a Reader
+[Create a Reader](https://github.com/KY-Programming/generator/wiki/v2:-Customizing#create-a-reader)
 
-Add a Writer
+[Create a Writer](https://github.com/KY-Programming/generator/wiki/v2:-Customizing#create-a-writer)
 
 # v1
 [Commands](https://github.com/KY-Programming/generator/wiki/v1:-Commands)
