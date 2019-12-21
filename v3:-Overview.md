@@ -33,10 +33,10 @@ For **.NET Framework** use the [KY.Generator.CLI.Full](https://www.nuget.org/pac
 For **.NET Core** use the [KY.Generator.CLI.Core.Full](https://www.nuget.org/packages/KY.Generator.CLI.Core.Full/) ![](https://img.shields.io/nuget/v/KY.Generator.CLI.Core.Full.svg?style=flat)
 
 ## Modules
-See modules section on right side
+See v2 modules section on right side
 
 ## Commands
-See commands section on right side
+See v2 commands section on right side
 
 ## Examples
-See examples section on right side
+See v2 examples section on right side
