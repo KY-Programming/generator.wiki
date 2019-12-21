@@ -5,6 +5,7 @@ The entry point of the generator is one of our CLI packages.
 
 ### Default
 The default package contains nearly all features and requires no other packages.
+The only missing feature is the GeneratorController to generate files via API calls.
 
 For **.NET Framework** use the [KY.Generator.CLI](https://www.nuget.org/packages/KY.Generator.CLI/) ![](https://img.shields.io/nuget/v/KY.Generator.CLI.svg?style=flat)
 
