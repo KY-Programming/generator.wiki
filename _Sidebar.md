@@ -1,3 +1,13 @@
+# v3
+[Overview](https://github.com/KY-Programming/generator/wiki/v3:-Overview)
+
+## Setup
+[Visual Studio](https://github.com/KY-Programming/generator/wiki/v3:-Setup-for-Visual-Studio)
+
+[Console/Powershell](https://github.com/KY-Programming/generator/wiki/v3:-Setup-for-Console-Powershell)
+
+[Errors](https://github.com/KY-Programming/generator/wiki/v3:-Errors)
+
 # v2
 [Overview](https://github.com/KY-Programming/generator/wiki/v2:-Overview)
 
@@ -5,8 +15,6 @@
 [Visual Studio](https://github.com/KY-Programming/generator/wiki/v2:-Setup-for-Visual-Studio)
 
 [Console/Powershell](https://github.com/KY-Programming/generator/wiki/v2:-Setup-for-Console-Powershell)
-
-[Errors](https://github.com/KY-Programming/generator/wiki/v2:-Errors)
 
 ## Configuration
 [Basics](https://github.com/KY-Programming/generator/wiki/v2:-Configuration-Basics)
