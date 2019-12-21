@@ -24,6 +24,13 @@ For **.NET Framework** use the [KY.Generator.CLI.Standalone](https://www.nuget.o
 
 For **.NET Core** use the [KY.Generator.CLI.Core.Standalone](https://www.nuget.org/packages/KY.Generator.CLI.Core.Standalone/) ![](https://img.shields.io/nuget/v/KY.Generator.CLI.Core.Standalone.svg?style=flat)
 
+### All features
+If you want all features install the Full package. They include all features as dependencies
+
+For **.NET Framework** use the [KY.Generator.CLI.Full](https://www.nuget.org/packages/KY.Generator.CLI.Full/) ![](https://img.shields.io/nuget/v/KY.Generator.CLI.Full.svg?style=flat)
+
+For **.NET Core** use the [KY.Generator.CLI.Core.Full](https://www.nuget.org/packages/KY.Generator.CLI.Core.Full/) ![](https://img.shields.io/nuget/v/KY.Generator.CLI.Core.Full.svg?style=flat)
+
 ## Modules
 See modules section on right side
 
