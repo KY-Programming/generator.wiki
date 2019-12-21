@@ -1,5 +1,3 @@
-# Errors
-
 ## MSB3073: The command "..." exited with code 3.
 ```
 error MSB3073: The command "C:\Examples\packages\ky.generator.cli.3.0.0\tools\KY.Generator.exe" "C:\Examples\generator.json" "C:\Examples\\" msbuild" exited with code 3.
