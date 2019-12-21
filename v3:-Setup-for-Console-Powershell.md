@@ -1,4 +1,3 @@
-# Setup for Console/Powershell
 Download KY.Generator.exe ![](https://img.shields.io/nuget/v/KY.Generator.CLI.svg?style=flat) from [Releases](https://github.com/KY-Programming/generator/releases)
 
 ### Run with configuration file
