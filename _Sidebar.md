@@ -6,6 +6,8 @@
 
 [Console/Powershell](https://github.com/KY-Programming/generator/wiki/v2:-Setup-for-Console-Powershell)
 
+[Errors](https://github.com/KY-Programming/generator/wiki/v2:-Errors)
+
 ## Configuration
 [Basics](https://github.com/KY-Programming/generator/wiki/v2:-Configuration-Basics)
 
