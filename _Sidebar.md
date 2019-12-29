@@ -8,6 +8,10 @@
 
 [Errors](https://github.com/KY-Programming/generator/wiki/v3:-Errors)
 
+## Modules
+Core
+- [Execute other configuration](https://github.com/KY-Programming/generator/wiki/v3:-Execute-other-Configuration)
+
 # v2
 [Overview](https://github.com/KY-Programming/generator/wiki/v2:-Overview)
 
