@@ -26,3 +26,6 @@ so you can run two different actions in separated process (like load a asp.net a
   ]
 }
 ```
+
+## Example
+[Execute a second generator.json](https://github.com/KY-Programming/generator/tree/master/Examples/Core/Execute)
