@@ -11,6 +11,7 @@
 ## Modules
 Core
 - [Execute other configuration](https://github.com/KY-Programming/generator/wiki/v3:-Execute-other-Configuration)
+- [Execute before build](https://github.com/KY-Programming/generator/wiki/v3:-Execute-before-build)
 
 # v2
 [Overview](https://github.com/KY-Programming/generator/wiki/v2:-Overview)
