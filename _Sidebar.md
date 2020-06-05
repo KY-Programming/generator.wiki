@@ -12,6 +12,7 @@
 Core
 - [Execute other configuration](https://github.com/KY-Programming/generator/wiki/v3:-Execute-other-Configuration)
 - [Execute before build](https://github.com/KY-Programming/generator/wiki/v3:-Execute-before-build)
+- [Change output path](https://github.com/KY-Programming/generator/wiki/v3:-Change-output-path)
 
 # v2
 [Overview](https://github.com/KY-Programming/generator/wiki/v2:-Overview)
