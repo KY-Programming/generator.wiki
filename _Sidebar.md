@@ -1,3 +1,8 @@
+# v4
+
+## Customizing
+[Create a minimal exe](https://github.com/KY-Programming/generator/wiki/v4:-Create-a-minimal-exe)
+
 # v3
 [Overview](https://github.com/KY-Programming/generator/wiki/v3:-Overview)
 
