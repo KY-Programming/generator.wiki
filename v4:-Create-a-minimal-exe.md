@@ -27,3 +27,5 @@ namespace KY.Generator
 }
 
 ```
+
+To use it as a nuget package, see [KY.Generator.CLI](https://github.com/KY-Programming/generator/tree/master/CLI)
