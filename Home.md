@@ -5,6 +5,8 @@ for Angular, Asp.net, Asp.net Core, Json, .net Reflection, .net Core Reflection
 
 The documentation for the latest generator version is found here:
 
+[Generator v5 Overview](https://generator.ky-programming.de/)
+
 [Generator v3 Overview](https://github.com/KY-Programming/generator/wiki/v3:-Overview)
 
 The v3 documentation is not complete yet. The configuration is equal to v2, except the setup.
