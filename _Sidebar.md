@@ -1,3 +1,7 @@
+# v5
+
+[Full Documentation](https://generator.ky-programming.de)
+
 # v4
 
 ## Customizing
